@@ -1,3 +1,5 @@
+# API REST – Busca de Jogadores de Futebol
+
 ## 🎯 Objetivo
 
 Desenvolver uma API REST para cadastro e busca de jogadores de futebol, garantindo controle de acesso e organização das informações para executivos e administradores de clubes.
