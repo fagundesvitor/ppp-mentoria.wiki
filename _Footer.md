@@ -1,5 +1,5 @@
 ```markdown
-# 📜 Regras de Negócio – ⚽ API REST – Busca de Jogadores de Futebol
+# Regras de Negócio – ⚽ API REST – Busca de Jogadores de Futebol
 
 ## 👤 Gestão de Usuários
 
@@ -62,11 +62,6 @@
   - Não há funcionalidade para remoção ou arquivamento de jogadores.
   - Cada endpoint deve validar as permissões do usuário antes de executar a ação.
   - Dados são armazenados em banco de dados em memória.
-
----
-
-> ⚠️ **Importante:** Todas as regras acima devem ser respeitadas para garantir a integridade e segurança do sistema.
-```
 
 # Épicos e User Stories - ⚽ API REST – Busca de Jogadores de Futebol
 
