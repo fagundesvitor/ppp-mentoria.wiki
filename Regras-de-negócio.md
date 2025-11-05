@@ -1,6 +1,3 @@
-Claro! Segue a versão das regras de negócio com índice (RN001, RN002, etc.), mantendo a organização e clareza para uso em documentação:
-
-```markdown
 # 📜 Regras de Negócio – API de Busca de Jogadores de Futebol
 
 ## 👤 Gestão de Usuários
