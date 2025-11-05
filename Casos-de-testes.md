@@ -1,3 +1,5 @@
+# User Story 2.2 – Cadastro de Características do Jogador
+
 ## 🎯 Visão Geral
 Este documento apresenta todos os cenários de teste gerados pelo permutador com condições para o cadastro de jogadores. Cada cenário explora diferentes combinações de variáveis de entrada, garantindo robustez e cobertura total das regras de negócio.
 
