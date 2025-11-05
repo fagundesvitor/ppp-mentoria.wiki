@@ -44,7 +44,7 @@
 ## 🔎 Consulta de Jogadores
 
 - **RN007 – Permissão de Consulta**
-  - Apenas executivos autenticados podem consultar jogadores.
+  - Administradores e Executivos autenticados podem consultar jogadores.
   - Executivos não podem cadastrar, editar ou remover jogadores.
 
 - **RN008 – Filtros de Pesquisa**
@@ -59,7 +59,6 @@
 ## 🚫 Restrições Gerais
 
 - **RN009 – Restrições Gerais**
-  - Não há funcionalidade para remoção ou arquivamento de jogadores.
   - Cada endpoint deve validar as permissões do usuário antes de executar a ação.
   - Dados são armazenados em banco de dados em memória.
 
