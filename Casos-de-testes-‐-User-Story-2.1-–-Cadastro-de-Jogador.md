@@ -1,5 +1,3 @@
-Claro! Aqui está o conteúdo reformatado em Markdown, seguindo o mesmo padrão visual e de organização do cadastro de posição, com emojis, destaques e separadores para cada cenário:
-
 ```markdown
 # 🏆 User Story: Cadastro de Jogador
 
