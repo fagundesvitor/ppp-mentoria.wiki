@@ -1,4 +1,3 @@
-```markdown
 ## 🎯 Visão Geral
 Este documento apresenta todos os cenários de teste gerados pelo permutador com condições para o cadastro de jogadores. Cada cenário explora diferentes combinações de variáveis de entrada, garantindo robustez e cobertura total das regras de negócio.
 
@@ -257,4 +256,3 @@ Cada cenário segue o formato Gherkin para facilitar a leitura e automação dos
 >*Então* o resultado será *Jogador cadastrado* ✅
 
 ---
-```
