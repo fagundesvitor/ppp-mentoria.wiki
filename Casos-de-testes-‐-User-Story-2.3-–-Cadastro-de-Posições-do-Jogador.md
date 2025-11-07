@@ -1,6 +1,3 @@
-```markdown
-# 🏷️ User Story: Cadastro de Posição
-
 ## 🎯 Visão Geral
 
 Este documento apresenta todos os cenários de teste gerados para o cadastro de posições. Cada cenário explora diferentes combinações de variáveis de entrada, garantindo robustez e cobertura total das regras de negócio.
@@ -55,4 +52,3 @@ E o token está como **inválido**
 Então o resultado será **Posição não cadastrada** ❌
 
 ---
-```
