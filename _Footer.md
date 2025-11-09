@@ -1,5 +1,3 @@
----
-
 # ⚽️ API de Busca de Jogadores de Futebol
 
 Bem-vindo(a) à Wiki do projeto **API de Busca de Jogadores de Futebol**!  
