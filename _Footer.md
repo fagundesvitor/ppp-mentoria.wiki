@@ -1,5 +1,3 @@
-Claro! Aqui está o conteúdo da Home da sua Wiki, já formatado em Markdown para ser usado no GitHub Wiki (ou em qualquer sistema que aceite Markdown). Sinta-se à vontade para ajustar os links das páginas conforme a estrutura real da sua Wiki.
-
 ---
 
 # ⚽️ API de Busca de Jogadores de Futebol
