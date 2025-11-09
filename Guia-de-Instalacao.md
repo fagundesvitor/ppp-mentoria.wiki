@@ -1,5 +1,3 @@
-## 🚀 Guia de Instalação
-
 Este guia apresenta o passo a passo para instalar, executar e validar a **API para consultar situação e características de jogadores de futebol** em seu ambiente local.
 
 ---
