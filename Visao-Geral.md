@@ -1,8 +1,4 @@
-Com certeza! Aqui está a página **Visão Geral** da sua Wiki, formatada no mesmo padrão acolhedor e organizado da Home, e baseada nas informações que você forneceu sobre a API de Busca de Jogadores de Futebol:
-
----
-
-# 👀 Visão Geral
+## 👀 Visão Geral
 
 A **API de Busca de Jogadores de Futebol** é um projeto desenvolvido para demonstrar, na prática, conceitos essenciais de arquitetura de software, autenticação, testes e documentação em aplicações Node.js. O sistema simula o dia a dia de clubes de futebol, permitindo o cadastro e a busca de jogadores, além da gestão de usuários com diferentes níveis de permissão.
 
