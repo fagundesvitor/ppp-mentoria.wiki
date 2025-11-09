@@ -4,7 +4,7 @@ A **API de Busca de Jogadores de Futebol** é um projeto desenvolvido para demon
 
 ---
 
-## 🎯 Principais Objetivos
+### 🎯 Principais Objetivos
 
 - **Facilitar o cadastro e a consulta de jogadores** com múltiplas características e posições.
 - **Garantir segurança e controle de acesso** por meio de autenticação via Bearer Token, diferenciando administradores e executivos.
@@ -14,7 +14,7 @@ A **API de Busca de Jogadores de Futebol** é um projeto desenvolvido para demon
 
 ---
 
-## 👤 Público-Alvo
+### 👤 Público-Alvo
 
 Este projeto é ideal para:
 
@@ -24,7 +24,7 @@ Este projeto é ideal para:
 
 ---
 
-## 🚩 Funcionalidades em Destaque
+### 🚩 Funcionalidades em Destaque
 
 - Cadastro e autenticação de administradores e executivos.
 - Cadastro detalhado de jogadores, incluindo múltiplas características e posições.
@@ -34,7 +34,7 @@ Este projeto é ideal para:
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+### 🛠️ Tecnologias & Ferramentas
 
 - **Node.js** & **Express** para construção da API REST.
 - **Banco em memória** para armazenamento dos dados (foco didático).
@@ -45,7 +45,3 @@ Este projeto é ideal para:
 ---
 
 > Para detalhes sobre instalação, uso, endpoints e critérios de aceite, utilize o menu lateral ou acesse as próximas seções da Wiki.
-
----
-
-Se quiser adaptar algum item ou incluir mais detalhes, é só avisar!
