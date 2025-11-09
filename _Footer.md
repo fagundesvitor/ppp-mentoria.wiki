@@ -66,7 +66,6 @@ Este projeto é voltado para desenvolvedores, recrutadores e profissionais inter
 2. [Guia de Instalação](./Guia-de-Instalacao)
 3. [Épicos & User Stories](./Epicos-e-User-Stories)
 4. [Documentação da API (Swagger)](./Documentacao-Swagger)
-5. [FAQ](./FAQ)
 
 ---
 
