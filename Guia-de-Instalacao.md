@@ -85,7 +85,7 @@ Os testes funcionais garantem que as principais funcionalidades da API estejam c
 - Cadastro e consulta de jogadores
 - Validação das regras de negócio e autenticação
 
-> Os testes estão localizados na pasta `cypress/` do projeto.
+> Os testes estão localizados na pasta `test/cypress/` do projeto.
 
 ---
 
